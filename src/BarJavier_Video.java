@@ -1,3 +1,26 @@
+/*
+StringTokenizer
+    Sirve para separar un texto en diferentas partes utilizando loos espacios como separadores
+    StringTokenizer st = new StringTokenizer(linea);
+NextToquen()
+    Obtiene la siguiente parte del texto separado por StringTokenizar.
+    String categoria = st.nextToken()
+Float.parseFloat()
+    Convierte un texto string en un numero decimal float
+    float importe = Float.parseFloat(st.nextToken());
+CharAt(0)
+    Obtiene el caracter que esta en la posición undicafa de un texto. Las posiciones empiezan en 0
+    char codigo = textoCategoria.charAt(0);
+return -1;
+    Se utiliza habitualmente para indicar que no se ha encontrado un elemento en una busqueda
+    return -1;
+Static final
+    Static significa que pertenece a la clase y final y que no se puede registrarla variable a otro array o valor
+    static final char[] codes = {'D','A','M','I','C'};
+
+ME HE QUEDADO POR EL NUMERO 9
+
+ */
 import java.io.BufferedReader;
 import java.io.BufferedWriter;
 import java.io.InputStreamReader;
@@ -5,11 +28,13 @@ import java.io.OutputStreamWriter;
 import java.util.StringTokenizer;
 
 public class BarJavier_Video {
+    // Establecer el array
+    // En esta caso 2 (uno con las iniciales)(Otra con las
     static final char[] codes = {'D','A','M','I','C'};
     static final String[] nombres = {"Desayunos", "Comidas", "Meriendas", "Cenas", "Copas"};
 
     public static void main(String[]args) throws Exception{
-        //Asistentes
+        //Importo el buffer reader y el writter
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
         BufferedWriter out = new BufferedWriter(new OutputStreamWriter(System.out));
 
