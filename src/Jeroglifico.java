@@ -1,15 +1,20 @@
-import java.io.BufferedReader;
-import java.io.BufferedWriter;
-import java.io.InputStreamReader;
-import java.io.OutputStreamWriter;
+import java.io.BufferedReader; // Lee información
+import java.io.BufferedWriter; // Escribe información
+import java.io.InputStreamReader; // Convierte la entrada de datos en caracteres
+import java.io.OutputStreamWriter; // Convertir caracteres para convertirlos en salida
 
 import static java.io.FileDescriptor.out;
 
 public class Jeroglifico {
+    // Genera un char (donde estan los valores)
     private static final char[] SIMBOLO = {
             'T', 'G', 'C', 'F', 'D', 'R', 'H'
     };
+
     public static void main(String[] args) throws Exception{
+        // Importa el buffer writer y el reader
+        // Buffer writter es para escribir algo (Equivalente a un sout)
+        // Buffer Reader es para escribir o dar valores al programa (equivalente a un scanner)
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in ));
         BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(System.out));
 
